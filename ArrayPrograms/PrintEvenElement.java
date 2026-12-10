@@ -1,0 +1,12 @@
+package com.jspider.ArrayPrograms;
+
+public class PrintEvenElement {
+	public static void main(String[] args) {
+		int a[]= {20,30,11,21, 90,100,10};
+		for(int i=0;i<=a.length-1;i++) {
+			if(a[i]%2==0) {
+				System.out.print(a[i] +" ");
+			}
+		}
+	}
+}
